@@ -1,0 +1,111 @@
+{
+  "name": "agent-toolbox",
+  "description": "직접 만든 스킬·플러그인과 자주 쓰는 외부 스킬 링크 모음",
+  "owner": {
+    "name": "yeochul-jeon"
+  },
+  "plugins": [
+    {
+      "name": "overnight",
+      "description": "자기 전에 AI에게 밤샘 작업을 맡기고 아침에 브리핑을 받는 스킬 (HyunSeob)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HyunSeob/skills.git",
+        "path": "skills",
+        "sha": "9a5560c2107029b4f6ab9090c3f63a6570a7b822"
+      },
+      "homepage": "https://github.com/HyunSeob/skills/tree/9a5560c2107029b4f6ab9090c3f63a6570a7b822/skills/overnight",
+      "skills": [
+        "./overnight"
+      ]
+    },
+    {
+      "name": "in-your-own-words",
+      "description": "AI가 이해한 내 목표와 문제를 자기 말로 다시 설명 (pstack, Lauren Tan)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack/skills",
+        "sha": "bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a"
+      },
+      "homepage": "https://github.com/cursor/plugins/tree/bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a/pstack/skills/in-your-own-words",
+      "skills": [
+        "./in-your-own-words"
+      ]
+    },
+    {
+      "name": "principle-attack-the-premise",
+      "description": "같은 전제로 두 번 이상 고쳐도 실패할 때 전제부터 시험 (pstack, Lauren Tan)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack/skills",
+        "sha": "bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a"
+      },
+      "homepage": "https://github.com/cursor/plugins/tree/bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a/pstack/skills/principle-attack-the-premise",
+      "skills": [
+        "./principle-attack-the-premise"
+      ]
+    },
+    {
+      "name": "reframe",
+      "description": "지금 만드는 것을 가리키는 전문 용어를 배우고 설명을 다시 쓰기 (pstack, Lauren Tan)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack/skills",
+        "sha": "b7b93c36be9bcc36a74db438e0fd385d660bc559"
+      },
+      "homepage": "https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/reframe",
+      "skills": [
+        "./reframe"
+      ]
+    },
+    {
+      "name": "sharpen",
+      "description": "작업을 크게가 아니라 깊게 만들어 프롬프트 다시 쓰기 (pstack, Lauren Tan)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack/skills",
+        "sha": "b7b93c36be9bcc36a74db438e0fd385d660bc559"
+      },
+      "homepage": "https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/sharpen",
+      "skills": [
+        "./sharpen"
+      ]
+    },
+    {
+      "name": "agent-flow",
+      "description": "서브에이전트 트리를 보여 주는 mod",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/davila7/claude-code-templates.git",
+        "path": "cli-tool/components/mods/ui/agent-flow",
+        "sha": "79182c51fbaa0e5ed14577ffe55b547a6541337a"
+      },
+      "homepage": "https://github.com/davila7/claude-code-templates/tree/79182c51fbaa0e5ed14577ffe55b547a6541337a/cli-tool/components/mods/ui/agent-flow"
+    },
+    {
+      "name": "mermaid-draw",
+      "description": "답변의 mermaid 블록을 그림으로 보여 주는 mod",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/galElmalah/claude-mods.git",
+        "path": "claude-mermaid",
+        "sha": "f7e8416f994738293cb39fea75cc9f0ba387e91a"
+      },
+      "homepage": "https://github.com/galElmalah/claude-mods/tree/f7e8416f994738293cb39fea75cc9f0ba387e91a/claude-mermaid"
+    },
+    {
+      "name": "spring-skills",
+      "description": "Spring Boot 개발 스킬 10종",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yeochul-jeon/spring-boot-claude-skill.git",
+        "sha": "7123ddd405d55ff98bd5b38aec5a9c99f9fec9ac"
+      },
+      "homepage": "https://github.com/yeochul-jeon/spring-boot-claude-skill"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# setup.sh 가 읽는 설치 목록
+#   marketplace <이름> <출처>        배포처 등록
+#   sync        <플러그인@배포처>    기본 설치. 다시 실행하면 목록의 버전으로 업데이트
+#   keep        <플러그인@배포처>    기본 설치. 이미 있으면 버전을 바꾸지 않음
+#   optional    <플러그인@배포처>    ./setup.sh --all 일 때만 설치
+# agent-toolbox 배포처는 이 폴더이며 setup.sh 가 직접 등록한다.
+
+marketplace devflow-mods yeochul-jeon/devflow-mods#stable
+marketplace claude-hud jarrodwatts/claude-hud
+marketplace thedotmack thedotmack/claude-mem
+marketplace openai-codex openai/codex-plugin-cc
+marketplace claude-community anthropics/claude-plugins-community
+marketplace claude-video bradautomates/claude-video
+marketplace claude-code-warp warpdotdev/claude-code-warp
+marketplace antigravity-for-claude-code yuting0624/antigravity-for-claude-code
+marketplace claude-plugins-official anthropics/claude-plugins-official
+
+# 직접 만든 것
+sync team-board@devflow-mods
+sync work-plan@devflow-mods
+sync plain-terms@devflow-mods
+sync draw@devflow-mods
+sync look-back@devflow-mods
+sync eli12@devflow-mods
+sync ste100@devflow-mods
+sync study@devflow-mods
+sync next-steps@devflow-mods
+sync prompt-coach@devflow-mods
+sync image-preview@devflow-mods
+
+# 외부 스킬·mod: 커밋 번호는 .claude-plugin/marketplace.json 에 고정.
+sync overnight@agent-toolbox
+sync in-your-own-words@agent-toolbox
+sync principle-attack-the-premise@agent-toolbox
+sync reframe@agent-toolbox
+sync sharpen@agent-toolbox
+sync agent-flow@agent-toolbox
+sync mermaid-draw@agent-toolbox
+
+# 외부 플러그인
+keep claude-hud@claude-hud
+keep claude-mem@thedotmack
+keep codex@openai-codex
+keep eli5@claude-community
+keep watch@claude-video
+keep warp@claude-code-warp
+keep antigravity@antigravity-for-claude-code
+keep claude-code-setup@claude-plugins-official
+
+# 필요할 때만
+optional spring-skills@agent-toolbox
