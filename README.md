@@ -4,6 +4,8 @@
 
 외부 스킬은 복사하지 않고 원본 저장소의 특정 커밋에 링크합니다.
 
+목록 구성은 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)를 참고했습니다. Claude Code 팁과 워크플로 비교표를 출처와 함께 모아 둔 저장소입니다.
+
 ## 새 PC에 설치
 
 필요한 것: Claude Code, `git`, `python3`
